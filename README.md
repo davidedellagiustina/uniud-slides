@@ -1,23 +1,6 @@
-<!-- ToC hint -->
-<div align=right>Table of Contents ↗️</div>
+# UniUD Slides
 
-<!-- Header -->
-<br/>
-<p align="center">
-    <a href="https://github.com/davidedellagiustina/uniud-slides">
-        <img src="./.github/assets/logo.png" alt="Logo" height=80>
-    </a>
-    <h1 align="center">UniUD Slides</h1>
-    <p align="center">
-        <img src="https://img.shields.io/static/v1?label=&message=uniud&color=0000ff" alt="uniud">
-        <img src="https://img.shields.io/static/v1?label=template&message=slides&color=orange" alt="slides template">
-        <br/>
-        Unofficial <a href="https://typst.app">Typst</a> template for presentation slides at the <a href="https://www.uniud.it/it">University of Udine</a>.
-        <br/>
-    </p>
-</p>
-
-<!-- Readme contents -->
+Unofficial <a href="https://typst.app">Typst</a> template for presentation slides at the <a href="https://www.uniud.it/it">University of Udine</a>.
 
 ## Preview
 
