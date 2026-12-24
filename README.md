@@ -1,4 +1,4 @@
-# UniUD Slides
+# UniUD slides
 
 Unofficial <a href="https://typst.app">Typst</a> template for presentation slides at the <a href="https://www.uniud.it/it">University of Udine</a>.
 
@@ -8,7 +8,7 @@ Unofficial <a href="https://typst.app">Typst</a> template for presentation slide
 | -------------------------------------------------------- | ---------------------------------------------------------- |
 | Title slide                                              | Content slide                                              |
 
-## Usage Instructions
+## Usage
 
 ### Local installation
 
